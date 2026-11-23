@@ -1,4 +1,4 @@
-# కృషివాణి KrishiVaani
+# KrishiVaani
 ### *Voice-first AI agricultural assistant for Indian farmers*
 
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/)
